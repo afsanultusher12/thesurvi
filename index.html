@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Last Survivor – An endless runner game featuring a cyber survivor navigating a dangerous cave." />
+  <title>The Last Survivor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="game-wrapper">
+    <div class="canvas-container">
+
+      <!-- Game canvas -->
+      <canvas id="gameCanvas" width="800" height="450"></canvas>
+
+      <!-- Start screen overlay -->
+      <div id="startOverlay" class="overlay overlay-start">
+        <h1 class="title">The Last Survivor</h1>
+        <p class="subtitle">Hold Space / Click to fly. Survive 50 m with 3 lives for a Booster!</p>
+        <button id="btnStart" class="btn-start">Start Mission</button>
+      </div>
+
+      <!-- Game-over overlay -->
+      <div id="gameoverOverlay" class="overlay overlay-gameover">
+        <h1 class="gameover-title">MISSION FAILED</h1>
+        <div class="stats-row">
+          <div><p class="label">Score</p><p class="value" id="finalScore">0</p></div>
+          <div><p class="label">Distance</p><p class="value" id="finalDistance">0m</p></div>
+          <div><p class="label">Level</p><p class="value" id="finalLevel">1</p></div>
+        </div>
+        <button id="btnRetry" class="btn-retry">RETRY MISSION</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
